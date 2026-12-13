@@ -1,7 +1,7 @@
 # Research
 
 新增可独立使用的研究清单规则：保留目标与选择依据，同题续接，研究、本地接受及线上同步分别回核。提供包外空白模板，不携带维护者的真实队列或报告。
-[Release and recovery](docs/releases/2.3.0.md)
+[Release and recovery](docs/releases/2.3.1.md)
 
 ## 按任务进入
 

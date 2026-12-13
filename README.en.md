@@ -1,7 +1,7 @@
 # Research
 
 Adds standalone backlog maintenance preserving goals and selection context, one current record per question and separate research/local/online receipt status. Includes a recipient-owned blank template, no private queue or reports.
-[Release and recovery](docs/releases/2.3.0.md)
+[Release and recovery](docs/releases/2.3.1.md)
 
 ## Task entry points
 
