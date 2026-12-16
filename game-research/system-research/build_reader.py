@@ -28,6 +28,11 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def navigation_title(title):
+    """List/route counters own numbering; source headings retain their identity."""
+    return re.sub(r'^\s*(?:\d+[.．、](?!\d)\s*|[一二三四五六七八九十百零〇]+、\s*)', '', title)
+
+
 def local(root, value):
     if not isinstance(value, str) or not value or Path(value).is_absolute():
         raise ValueError('Expected a relative case path')
@@ -160,7 +165,7 @@ def build(case, powershell=None):
             if old_id:
                 heading_targets[old_id] = spec['id']
                 element.attrib.pop('id')
-            title_by_id[spec['id']] = element.text_content().strip()
+            title_by_id[spec['id']] = navigation_title(element.text_content().strip())
             section_index += 1
         current.append(element)
     if section_index != len(config['sections']):
@@ -175,15 +180,15 @@ def build(case, powershell=None):
             target = unquote(anchor.get('href')[1:])
             if target in heading_targets:
                 anchor.set('href', '#' + heading_targets[target])
-    contents = tree.Element('nav', id='contents', attrib={'aria-label':'目录'})
-    for group in groups:
-        container = etree.SubElement(contents, 'div')
-        etree.SubElement(container, 'h3').text = group['title']
-        listing = etree.SubElement(container, 'ol')
+    directory = etree.SubElement(cover, 'details', {'open': ''})
+    etree.SubElement(directory, 'summary').text = f'阅读目录（{len(title_by_id)}节）'
+    contents = etree.SubElement(directory, 'nav', id='contents', attrib={'aria-label':'章节目录'})
+    for i, group in enumerate(groups, 1):
+        container = etree.SubElement(contents, 'div', {'class':'toc-group', 'data-toc-group':group['sections'][0]})
+        number = '一二三四五六七八九十'[i-1] if i <= 10 else str(i)
+        etree.SubElement(container, 'h3').text = number + ' · ' + group['title']
         for key in group['sections']:
-            item = etree.SubElement(listing, 'li')
-            etree.SubElement(item, 'a', href='#' + key).text = title_by_id[key]
-    cover.append(contents)
+            etree.SubElement(container, 'a', href='#' + key).text = title_by_id[key]
     serialize = lambda element: tree.tostring(element, encoding='unicode', method='html')
     esc = html.escape
     prototype_url = quote(Path(os.path.relpath(prototype, output.parent)).as_posix(), safe='/')

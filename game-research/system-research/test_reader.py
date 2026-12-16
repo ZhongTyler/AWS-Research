@@ -33,6 +33,10 @@ class ReaderTest(unittest.TestCase):
         output = (self.root / 'reader/index.html').read_text(encoding='utf8')
         for expected in ('id="rn-toggle"', 'id="rn-guide-rules"', '../diagram.svg', '../playable/lab.html', '<table>', 'id="prototype-dialog"'):
             self.assertIn(expected, output)
+        self.assertIn('阅读目录（2节）', output)
+        self.assertIn('data-toc-group="rules"', output)
+        self.assertIn('href="#rules">规则</a>', output)
+        self.assertIn('一、规则', output)
         self.assertEqual(receipt['sections'], 2)
         self.assertEqual(receipt['routes'], 1)
         self.assertTrue(receipt['navigation']['content_byte_preserved'])
