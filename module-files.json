@@ -52,10 +52,10 @@
     ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
     ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
     "AGENTS.md": "d95ee9f26a93102cb32d3b3f3d74681fa368286c139e1d62ff4be8651aa6236b",
-    "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-    "LICENSE-NOTICE.md": "15cd4ccbc67b328e368766cbbd8a3f69fc490406cfa8df16535f21825add0db8",
-    "README.en.md": "cd9f57fdfa6997d892be62bf19520c1deec56d61bffd03797c78ea74460fa542",
-    "README.md": "395570f89d2343640bdf939be351ea1c5522323cdc528d7d1be4fd0c0dd9b820",
+    "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+    "LICENSE-NOTICE.md": "c39fef88c8e6e061dd51797d76e11b64cfbe74c0f35ac2cbf9a84fac5c324c6c",
+    "README.en.md": "0836fcb715d89254362b02c335ec1a6a03d64e243a35261c46eb5a96ebe54a9a",
+    "README.md": "1188f3aba9b6d69bb785e2df1da74c31f306c4989f899c41b6a22571b4044c69",
     "RESEARCH_PROTOCOL.md": "c3519a174a62cd986df543220ea22601b371bd6c81c1bb5205cd95048e15e704",
     "_release.json": "965e80d5402043b9e74899071ec0a3183989a3e954a7d9126ae035750717b755",
     "docs/2.2.0-review.md": "b610f5322518dd268b2d77e981c67a2f7f335fc5b315b11676ca9b127d044d17",
@@ -177,7 +177,7 @@
     "integrations/rea/source-lock.json": "bea12efe8048ba1d414321bed9eb337631b6b463a1945c50abd359d9bae49c8f",
     "integrations/rea/vendor/REA-LICENSE.txt": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
     "integrations/rea/vendor/rea-agents-6.4.0.tgz": "59eb1604b8db75f522d4a975c36ce6b4a2ad465e43bad165f9a8f728391db9b8",
-    "module.json": "aca46a5c8e3e8a8dfdabc9190a5568873a43ecae2c4e360afde25ce542949735",
+    "module.json": "17ddb2e2d89968e586f5518361a470cb4294c45c27e44af8e9a41b7cbb754bfd",
     "proactive/README.md": "d34de946028f566fee551e1c04bd529a1397c18ce5db26c50322837c99eb8ab8",
     "proactive/cost.py": "50bf3624b3c3907ed83681e3a464882ef04b608ee8691ed878019ee60d1bac51",
     "proactive/reporting.md": "53f4de096ecd93c18a6cf15baad603343d8c211dc1cbe136c658412f62a689b0",
@@ -220,5 +220,5 @@
   },
   "id": "research",
   "schema_version": 1,
-  "version": "2.4.0"
+  "version": "2.4.1"
 }
