@@ -2,9 +2,9 @@
 
 Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Independent users may choose their tools for their own non-Anthropic purposes. Third-party material and earlier versions retain their respective terms.
 
-[2.4.0 · Release and recovery](docs/releases/2.4.0.md)
+[2.5.0 · Release and recovery](docs/releases/2.5.0.md)
 
-Adds standalone backlog maintenance preserving goals and selection context, one current record per question and separate research/local/online receipt status. Includes a recipient-owned blank template, no private queue or reports.
+Resume a question from gaps in its existing evidence. [Check saved report receipts offline](validation/report-readback.md) for version, file coverage and freshness. For [system studies](game-research/system-research/README.md), distinguish a prepared scene from progress reachable through normal play.
 
 ## Task entry points
 
